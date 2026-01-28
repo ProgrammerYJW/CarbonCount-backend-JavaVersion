@@ -1,0 +1,10 @@
+com.Tenxing.TenxingCarbonCountApplication=org.springframework.stereotype.Component,org.springframework.boot.SpringBootConfiguration
+com.Tenxing.send.controller.UserRecordController=org.springframework.stereotype.Component
+com.Tenxing.send.controller.UsersController=org.springframework.stereotype.Component
+com.Tenxing.send.controller.ZoneListController=org.springframework.stereotype.Component
+com.Tenxing.send.controller.getNCFController=org.springframework.stereotype.Component
+com.Tenxing.send.controller.getNDVIcontroller=org.springframework.stereotype.Component
+com.Tenxing.send.service.impl.UserRecordServiceImpl=org.springframework.stereotype.Component
+com.Tenxing.send.service.impl.UsersServiceImpl=org.springframework.stereotype.Component
+com.Tenxing.send.service.impl.ZoneListServiceImpl=org.springframework.stereotype.Component
+com.Tenxing.util.MyBatisPlusConfig=org.springframework.stereotype.Component

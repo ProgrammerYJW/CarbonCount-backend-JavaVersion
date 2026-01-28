@@ -1,0 +1,8 @@
+
+USE `cloudta_notify`;
+delete from cloudta_system_param where id = '1673230924071944194';
+delete from cloudta_system_param where id = '1673585738962264066';
+delete from cloudta_system_param where id = '1673591696660717570';
+insert into `cloudta_system_param` (`id`, `name`, `param_key`, `param_value`, `description`, `create_time`, `is_deleted`) values('1673230924071944194','单价','unitprice','[{\"key\":\"sms\",\"name\":\"短信\"},{\"key\":\"voice\",\"name\":\"语音\"},{\"key\":\"wechat\",\"name\":\"微信\"},{\"key\":\"yuntaemail\",\"name\":\"邮件\"}]',NULL,'2023-06-26 15:25:14','1');
+insert into `cloudta_system_param` (`id`, `name`, `param_key`, `param_value`, `description`, `create_time`, `is_deleted`) values('1673585738962264066','服务类型','serviceType','[{\"name\":\"短信\",\"value\":\"sms\"},{\"name\":\"电话\",\"value\":\"voice\"},{\"name\":\"微信\",\"value\":\"wechat\"},{\"name\":\"企业微信\",\"value\":\"qywechat\"},{\"name\":\"钉钉\",\"value\":\"dingtalk\"},{\"name\":\"云塔邮件\",\"value\":\"yuntaemail\"}]','服务类型','2023-06-27 14:55:09','1');
+insert into `cloudta_system_param` (`id`, `name`, `param_key`, `param_value`, `description`, `create_time`, `is_deleted`) values('1673591696660717570','供应商类型','providerType','[{\"type\":\"voice\",\"id\":\"aliyun\",\"name\":\"阿里云\"},{\"type\":\"qywechat\",\"id\":\"qywechat\",\"name\":\"企业微信消息通知\"},{\"type\":\"sms\",\"id\":\"aliyunSms\",\"name\":\"阿里云短信服务\"},{\"type\":\"dingtalk\",\"id\":\"dingtalk\",\"name\":\"钉钉消息通知\"},{\"type\":\"wechat\",\"id\":\"wechatSms\",\"name\":\"微信消息通知\"},{\"type\":\"yuntaemail\",\"id\":\"yuntaEmail\",\"name\":\"云塔邮件通知\"}]','供应商类型','2023-06-27 15:18:49','1');
